@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  body {
+    margin: 0;
+    font-family: 'Merriweather', serif;
+    background: #FDF6EC;
+    scroll-behavior: smooth;
+  }
+  .bolo{
+    height: 300px;
+  width: 300px;
+  border-radius: 30px;
+  display: block;       /* importante para margin auto funcionar */
+  margin: 20px auto;    /* centraliza horizontalmente */
+  
+  }
+
+  .barra {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(90deg, #4B2E2B, #B22222);
+    color: #FDF6EC;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 18px;
+    border-bottom: 4px solid #D2A679;
+    box-sizing: border-box;
+    z-index: 10;
+  }
+
+  .logo {
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .cacto {
+    width: 6px;
+    height: 28px;
+    background: #D2A679;
+    position: relative;
+    margin-right: 10px;
+    border-radius: 3px;
+  }
+  .cacto::before,
+  .cacto::after {
+    content: "";
+    position: absolute;
+    width: 6px;
+    height: 14px;
+    background: #D2A679;
+    border-radius: 3px;
+  }
+  .cacto::before {
+    left: -8px;
+    top: 6px;
+  }
+  .cacto::after {
+    right: -8px;
+    top: 10px;
+  }
+
+  nav {
+    display: flex;
+    gap: 16px;
+  }
+
+  nav a {
+    color: #FDF6EC;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+  }
+
+  nav a.active {
+    color: #D2A679; /* link ativo */
+  }
+
+  @media (max-width: 600px) {
+    .logo {
+      font-size: 16px;
+    }
+    nav a {
+      font-size: 13px;
+      padding: 4px;
+    }
+  }
+
+  main {
+    padding-top: 80px;
+  }
+
+  section {
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  #inicio { background: #FDF6EC; }
+  #receita { background: #FFF2E0; }
+  #historia { background: #FFE5D4; }
+
+  h1 {
+    margin-top: 0;
+    font-size: 28px;
+    color: #4B2E2B;
+  }
+
+  p, li {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #4B2E2B;
+  }
+
+  ul {
+    padding-left: 20px;
+  }
+
+</style>
+</head>
+<body>
+
+<header class="barra">
+  <div class="logo">
+    <div class="cacto"></div>
+    Mingau de Tapioca
+  </div>
+  <nav>
+    <a href="#inicio" class="menu-link">Início</a>
+    <a href="#receita" class="menu-link">Receita</a>
+    <a href="#historia" class="menu-link">História</a>
+  </nav>
+</header>
+
+<main>
+  <section id="inicio">
+    <h1>Início</h1>
+    <p>Bem-vindo ao portal do Mingau de Tapioca! Aqui você vai aprender a preparar essa deliciosa iguaria típica do Nordeste, diretamente Maranhão, e ainda conhecer sua história e tradição.</p>
+    <img class="bolo" src="bolo.jpg" alt="">
+</section>
+
+  <section id="receita">
+    <h1>Receita do Mingau de Tapioca</h1>
+    
+    <h2>Ingredientes</h2>
+    <ul>
+      <li>1 xícara (chá) de tapioca granulada</li>
+      <li>500 ml de leite</li>
+      <li>4 colheres (sopa) de açúcar (ou a gosto)</li>
+      <li>1 pitada de sal</li>
+      <li>Canela em pau ou em pó a gosto</li>
+      <li>Cravo (opcional)</li>
+      <li>Leite condensado (opcional, para servir)</li>
+    </ul>
+
+    <h2>Modo de Preparo</h2>
+    <ol>
+      <li>Em uma panela, coloque o leite, o açúcar, o sal, a canela e o cravo, e leve ao fogo médio até começar a ferver.</li>
+      <li>Acrescente a tapioca granulada mexendo sempre para não empelotar.</li>
+      <li>Cozinhe em fogo baixo por cerca de 10 a 15 minutos, mexendo, até que a tapioca esteja macia e o mingau, cremoso.</li>
+      <li>Se ficar muito grosso, adicione mais leite.</li>
+      <li>Sirva quente, polvilhado com canela, ou gelado com leite condensado por cima.</li>
+    </ol>
+
+    <h2>Dicas</h2>
+    <ul>
+      <li>Deixe a tapioca de molho em leite frio por 10 a 15 minutos antes de levar ao fogo. Isso ajuda a cozinhar mais rápido e evita grumos.</li>
+      <li>Enquanto estiver no fogo, mexa continuamente para não grudar no fundo nem empelotar.</li>
+      <li>Se preferir mais ralo, acrescente leite aos poucos; se quiser mais grosso, cozinhe por mais tempo.</li>
+    </ul>
+  </section>
+
+  <section id="historia">
+    <h1>História</h1>
+    <p>O mingau de tapioca é uma tradição nordestina com raízes antigas, passada de geração em geração. Feito com tapioca granulada hidratada no leite, açúcar e especiarias como canela, é servido quente ou gelado e apreciado tanto no café da manhã quanto nas festas juninas. Surgiu como uma adaptação indígena ao uso da mandioca, incorporando ingredientes trazidos pelos colonizadores portugueses, e tornou-se um símbolo de aconchego e sabor caseiro no Nordeste brasileiro.</p>
+  </section>
+</main>
+
+<script>
+  const sections = document.querySelectorAll('section');
+  const navLinks = document.querySelectorAll('.menu-link');
+
+  window.addEventListener('scroll', () => {
+    let current = '';
+
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop - 100;
+      if (pageYOffset >= sectionTop) {
+        current = section.getAttribute('id');
+      }
+    });
+
+    navLinks.forEach(link => {
+      link.classList.remove('active');
+      if (link.getAttribute('href') === '#' + current) {
+        link.classList.add('active');
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
